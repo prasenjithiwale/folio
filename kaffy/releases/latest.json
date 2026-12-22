@@ -1,30 +1,30 @@
 {
-  "version": "v0.6.0",
-  "published_at": "2026-10-19T16:53:42Z",
+  "version": "v0.7.0",
+  "published_at": "2026-12-22T08:11:20Z",
   "assets": [
     {
       "target": "aarch64-apple-darwin",
-      "url": "v0.6.0/kaffy-v0.6.0-aarch64-apple-darwin.tar.gz",
-      "size": 7319176,
-      "sha256": "4d109915db03429ac9f4ebf15ce42f0841d0e8389bdd39af53768b52e2e7821a"
+      "url": "v0.7.0/kaffy-v0.7.0-aarch64-apple-darwin.tar.gz",
+      "size": 7502832,
+      "sha256": "65918ee6da2d38458e1c302d9fb30bdefbc6a64475fc9dabef9f4f480a9b2783"
     },
     {
       "target": "aarch64-unknown-linux-musl",
-      "url": "v0.6.0/kaffy-v0.6.0-aarch64-unknown-linux-musl.tar.gz",
-      "size": 8056310,
-      "sha256": "ef3b7f59dbd8ff5662191e3b75ce924e468f409b79f71c287b28e105cf29105e"
+      "url": "v0.7.0/kaffy-v0.7.0-aarch64-unknown-linux-musl.tar.gz",
+      "size": 8785930,
+      "sha256": "ffbaa839ea60c8d96e8eddec21804bfecf83345706bb4e9665f556b1962f0288"
     },
     {
       "target": "x86_64-apple-darwin",
-      "url": "v0.6.0/kaffy-v0.6.0-x86_64-apple-darwin.tar.gz",
-      "size": 7371479,
-      "sha256": "18360a662d5cae1e5c0f93938203175701b630d7eb3d9e27727a7de19ec3d371"
+      "url": "v0.7.0/kaffy-v0.7.0-x86_64-apple-darwin.tar.gz",
+      "size": 7565488,
+      "sha256": "e0b098393a1a2ed93fa44916a281ac17c86b1de9d8c454b5a73aa86b4a631735"
     },
     {
       "target": "x86_64-unknown-linux-musl",
-      "url": "v0.6.0/kaffy-v0.6.0-x86_64-unknown-linux-musl.tar.gz",
-      "size": 8332395,
-      "sha256": "73764fb7d893182baa2cf4bf98de7a28dd33e3be579b4c7972587ea20fc05293"
+      "url": "v0.7.0/kaffy-v0.7.0-x86_64-unknown-linux-musl.tar.gz",
+      "size": 9104213,
+      "sha256": "aea6db64d255c0594609bc8254691dc385b915f4385d155e623c7f6a382e04aa"
     }
   ]
 }
